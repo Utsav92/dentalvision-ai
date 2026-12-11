@@ -66,3 +66,8 @@ sh scripts/run_hires_training.sh                 # tooth segmentation + Phase 7 
 The odontogram appears only after an evaluated tooth model is copied to
 `checkpoints/ToothSegmenter.pt` and `experiments/teeth/val.json` exists.
 Tooth segmentation is PyTorch (MPS) only; it has no Core ML export yet.
+
+## License
+The source code is licensed under [AGPL-3.0](LICENSE). This does not cover the radiographs shown
+in the demo video, which come from DENTEX and remain CC BY-NC-SA 4.0 (non-commercial).
+See `documentation/licensing.md`.
