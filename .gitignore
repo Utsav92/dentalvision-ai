@@ -1,0 +1,9 @@
+.venv/
+datasets/
+checkpoints/
+experiments/
+outputs/
+manifests/*.csv
+__pycache__/
+*.pt
+*.mlpackage/

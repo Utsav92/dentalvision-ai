@@ -1,0 +1,41 @@
+{
+  "seed": 42,
+  "oversample": {
+    "periapical_lesion": 3,
+    "deep_caries": 2
+  },
+  "radiographs": {
+    "train": 526,
+    "official_test": 250,
+    "test": 101,
+    "val": 96
+  },
+  "train_list_length_after_oversampling": 895,
+  "near_duplicate_pairs_across_partitions": 0,
+  "md5_shared_across_partitions": 0,
+  "boxes": {
+    "train": {
+      "caries": 1676,
+      "impacted": 459,
+      "deep_caries": 441,
+      "periapical_lesion": 124
+    },
+    "val": {
+      "caries": 277,
+      "impacted": 97,
+      "deep_caries": 81,
+      "periapical_lesion": 19
+    },
+    "test": {
+      "caries": 332,
+      "impacted": 88,
+      "deep_caries": 85,
+      "periapical_lesion": 24
+    },
+    "official_test": {
+      "caries": 747,
+      "impacted": 221,
+      "periapical_lesion": 75
+    }
+  }
+}

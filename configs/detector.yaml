@@ -1,0 +1,31 @@
+# Pathology detector training configuration (see training/train_detector.py).
+model: yolo11s.pt          # COCO-pretrained weights (Ultralytics, AGPL-3.0)
+data: datasets/processed/yolo4/data.yaml
+imgsz: 960
+batch: 8
+epochs: 100
+patience: 20
+optimizer: AdamW
+lr0: 0.001
+lrf: 0.01
+weight_decay: 0.01
+cos_lr: true
+warmup_epochs: 3
+seed: 42
+workers: 4
+device: mps
+# Conservative augmentation. Horizontal flip is safe here because none of the
+# four classes encodes laterality; it must stay off for FDI numbering models.
+degrees: 5.0
+translate: 0.05
+scale: 0.2
+shear: 0.0
+perspective: 0.0
+fliplr: 0.5
+flipud: 0.0
+hsv_h: 0.0
+hsv_s: 0.0
+hsv_v: 0.25
+mosaic: 0.0
+mixup: 0.0
+erasing: 0.0
